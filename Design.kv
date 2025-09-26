@@ -1,0 +1,79 @@
+MDScreen:
+	MDFloatLayout:
+		size: root.width, root.height
+
+		MDIconButton:
+			id: Download
+			icon:"youtube"
+			user_font_size: "64sp"
+			pos_hint:{"center_x":0.5,"center_y": 0.9}
+
+		MDTextField:
+			id: Link
+			pos_hint: {"center_x":0.5,"center_y":0.7}
+			size_hint: None,None
+			size: 400,100
+			multiline: False
+			hint_text: "Link"
+			mode: "rectangle"
+		MDChip:
+			id: low
+			text: "Low quality"
+			icon: ""
+			pos_hint: {"center_x":0.2,"center_y":0.6}
+			size: 12,20
+			check: True
+			normal_color: 1,1,1,1
+			color: 255/255,0/255,40/255,1
+			selected_chip_color: .21176470535294, .098039627451, 1, 1
+		MDChip:
+			id: mid
+			text: "Medium quality"
+			pos_hint: {"center_x":0.5,"center_y":0.6}
+			icon: ""
+			size: 0,20
+			check: True
+			normal_color: 1,1,1,1
+			color: 255/255,0/255,40/255,1
+			selected_chip_color: .21176470535294, .098039627451, 1, 1
+		MDChip:
+			id: high
+			text: "High quality"
+			size: 12,20
+			icon: ""
+			pos_hint: {"center_x":0.8,"center_y":0.6}
+			check: True
+			normal_color: 1,1,1,1
+			color: 255/255,0/255,40/255,1
+			selected_chip_color: .21176470535294, .098039627451, 1, 1
+		MDChip:
+			id: audio
+			text: "mp3"
+			size: 40,20
+			icon: ""
+			pos_hint: {"center_x":0.5,"center_y":0.5}
+			check: True
+			normal_color: 1,1,1,1
+			color: 255/255,0/255,40/255,1
+			selected_chip_color: .21176470535294, .098039627451, 1, 1
+
+		MDIconButton:
+			id: Download
+			icon:"download"
+			user_font_size: "64sp"
+			pos_hint:{"center_x":0.5,"center_y": 0.4}
+			on_release: app.VidDown()
+		MDRaisedButton:
+			text: "Reset"
+			size: 40,20
+			pos_hint:{"center_x":0.5,"center_y": 0.3}
+			color: 1,0,0,1
+			on_release: app.reset()
+		AsyncImage:
+			id: thumbnail
+			pos_hint:{"center_x":0.5,"center_y":0.1}
+			size_hint: 0.9,0.2
+			source: ""
+			color: 0,0,0,0
+
+
